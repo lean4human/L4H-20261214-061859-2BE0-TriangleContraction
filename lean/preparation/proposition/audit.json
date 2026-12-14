@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "When no cut edge is selected, the two-protected-edge maximum still leaves a triangle edge available. When a cut edge is selected, the opposite edge is available.",
+      "clause": "source-claim",
+      "conclusion": "The output preserves the projected selected outside edges and has one additional edge, while maintaining disjointness from the protected set and bridgeless connectivity.",
+      "definitions": "The contraction replaces the three triangle vertices by one vertex. Protected edges outside the triangle remain protected and a protected inside edge protects its opposite cut edge.",
+      "dependencies": "Each cut in the contracted graph lifts to a cut in the original. The complement of the lifted matching subdivides the two retained edges incident to the cap.",
+      "hypotheses": "The original graph is simple, cubic and three-edge-connected with at least six vertices, and at most two of the triangle edges are protected.",
+      "nonvacuity": "Contracting an end triangle of the triangular prism gives the complete graph on four vertices and the empty contracted matching can be lifted.",
+      "quantifiers": "Every permitted triangle and protected set are covered, and each admissible matching of the corresponding contracted graph has its own lift.",
+      "scope_and_credit": "This is the explicit triangle contraction step on page eleven of Chu and Fujita’s proof of Lemma 4.6.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6a34f6fb362b8eb8c53265c8881ac5f1a5fc3c5c41343c96177d5e033feb37b8",
+  "repository": "lean4human/L4H-20261214-061859-2BE0-TriangleContraction",
+  "reviewer_operation": "site-review-ZYGCnURCpS9hGxeXNWWMhC8trpLFdXSGTCISKG9pan0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every permitted triangle and protected set are covered, and each admissible matching of the corresponding contracted graph has its own lift. The contraction replaces the three triangle vertices by one vertex. Protected edges outside the triangle remain protected and a protected inside edge protects its opposite cut edge. The original graph is simple, cubic and three-edge-connected with at least six vertices, and at most two of the triangle edges are protected. The output preserves the projected selected outside edges and has one additional edge, while maintaining disjointness from the protected set and bridgeless connectivity. When no cut edge is selected, the two-protected-edge maximum still leaves a triangle edge available. When a cut edge is selected, the opposite edge is available. Contracting an end triangle of the triangular prism gives the complete graph on four vertices and the empty contracted matching can be lifted.",
+  "source_digest": "c75e89b4241742901394313be8bdbd124a0139524d13c13933402714cb70c3a3",
+  "target_id": "proposition"
+}
