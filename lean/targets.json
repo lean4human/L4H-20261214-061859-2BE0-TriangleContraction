@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-061859-2BE0-TriangleContraction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c4230839b76b35a0bf17d682ba1276dabd55d776f3e465be2f2ee023a71b1120",
+      "source": {
+        "revision": "2c57affc74042b8f9d4ce399a0e610947df86cf1",
+        "path": "README.md",
+        "sha256": "c75e89b4241742901394313be8bdbd124a0139524d13c13933402714cb70c3a3",
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 11, proof of Lemma 4.6, triangle contraction and lift",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv December 2026, version one."
+      },
+      "reading": {
+        "en": {
+          "statement": "In a simple three-edge-connected cubic graph of order at least six, contract a triangle having at most two protected internal edges. Keep outside protections and protect each cut edge opposite a protected triangle edge. The contracted graph remains simple, cubic and three-edge-connected. Each admissible matching in it lifts to one with exactly one additional edge in the original graph.",
+          "title": "Protected matching lift through cubic triangle contraction",
+          "value": "This reduction increases matching size by one using triangle contraction, a different operation from the degree-two route suppression in Observation 4.1."
+        },
+        "zh": {
+          "statement": "在至少六阶的简单三边连通三正则图中，收缩一个至多含两条内部保护边的三角形。保留外部保护边，并保护每条与内部保护边相对的割边。缩减图仍为简单三正则三边连通图。其中每个合格匹配都能提升为原图中恰好多一条边的合格匹配。",
+          "title": "三正则图收缩三角形时的保护匹配提升",
+          "value": "该缩减通过收缩三角形使匹配多一条边。观察四点一处理的是二度顶点压缩。"
+        }
+      }
+    }
+  }
 }
